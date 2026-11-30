@@ -357,6 +357,25 @@
   ],
   "rules": [
     {
+      "id": "open-briefing",
+      "when": {
+        "event": "click",
+        "target": "open-briefing"
+      },
+      "if": [
+        {
+          "cond": "inScene",
+          "scene": "title"
+        }
+      ],
+      "then": [
+        {
+          "do": "changeScene",
+          "scene": "briefing"
+        }
+      ]
+    },
+    {
       "id": "begin-shift",
       "when": {
         "event": "click",
